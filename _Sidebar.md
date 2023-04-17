@@ -2,8 +2,4 @@
 
  [Microservices](Microservices)		
  
- [Containers](Containers)	
-
-# Other	
-
-  
+ [Containers](Containers)
