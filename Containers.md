@@ -20,3 +20,30 @@ Docker can be used to:
 - package microservice into an image
 - publish image to private container registry
 - run microservice in container
+
+## Dockerfiles
+> specification for an image created by Docker (script file with instructions on how to create image)
+
+* `FROM` - **base image**(see https://hub.docker.com/) for our derived new image
+* `WORKDIR` - ~~?~~
+* `COPY` - copy local files into new image
+* `RUN` - commands to run in image build process
+* `CMD` - which command to run when container instantiated
+
+You can package a microservice through the following command for example:
+```sh
+docker build -t video-streaming-v1 --file Dockerfile .
+```
+
+Additional Commands:
+* `docker image list` - view all images
+* `docker container list` - view all containers
+* `docker logs [id]` - view logs
+* `docker exec -it <container-id> sh` - shell into container (debug)
+* `docker stop <container-id>` - stop container
+* `docker rm <container-id>` - delete container
+
+Additional Flags:
+* `-d` - run in detatched mode; run in background
+- `-p` - bind ports HOST:CONTAINER (port forwarding)
+- `-e` - set env vars
