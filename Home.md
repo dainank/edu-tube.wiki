@@ -1,1 +1,3 @@
-Welcome to the edu-tube wiki!
+Welcome to the wiki for this repository.
+
+`See sidebar for page links -->`
