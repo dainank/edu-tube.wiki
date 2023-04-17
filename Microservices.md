@@ -33,8 +33,6 @@ Usually, a microservices application lives inside of a **cluster** and consists 
 
 The **cluster** can be orchestrated by a tool such as Kubernetes, while the entire system can be hosted on a virtual infrastructure provided by a cloud vendor.
 
-![a microservices application](https://user-images.githubusercontent.com/83029234/232525362-66c6c123-f64f-402f-8b8a-a79f0e95ad3d.png)
-
 # Key Benefits of Microservices
 - **Allows for fine-grained control** — _Microservices allow us to build an application with fine-grained control over scalability_
 - **Minimizes deployment risk** — _Microservices help us minimize deployment risk while maximizing the pace of development_
