@@ -47,3 +47,9 @@ Additional Flags:
 * `-d` - run in detatched mode; run in background
 - `-p` - bind ports HOST:CONTAINER (port forwarding)
 - `-e` - set env vars
+
+# Publishing Containers
+1. Create private container registry (Microsoft Azure)
+2. Authenticate with `docker login`
+3. Upload with `docker push`
+4. Test run with `docker run`
