@@ -51,5 +51,6 @@ Additional Flags:
 # Publishing Containers
 1. Create private container registry (Microsoft Azure)
 2. Authenticate with `docker login`
-3. Upload with `docker push`
-4. Test run with `docker run`
+3. Tag image with `docker tag`
+4. Upload with `docker push`
+5. Test run with `docker run`
