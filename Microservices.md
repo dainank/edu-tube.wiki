@@ -49,3 +49,24 @@ The **cluster** can be orchestrated by a tool such as Kubernetes, while the enti
 * **Docker Compose** - To test our microservices application on our development workstation
 * **Kubernetes** - To host our application in the cloud
 * **Terraform** - To build our production infrastructure in the cloud
+
+# Best Practices
+A few important practices when designing and implementing microservices:
+* keep your design simple (don't over design or future-proof the architecture)
+* apply continuous refactoring (to keep the simplicity during development)
+* a good design will emerge naturally
+
+## Key Principles
+### Single Responsibility
+Each microservice should be as small and simple as possible, thus each microservice should only cover a single conceptual area of business.
+
+### Loose Coupling
+Connections between microservices should be minimal, not sharing information unless required.
+
+### High Cohesion
+All `src` code within a single microservice should belong together, contributing to the problem in that service's area of responsbility.
+
+## Domain Driven Design (DDD)
+> a collection of principles and patterns that help developers craft elegant object systems
+
+~~TODO~~
