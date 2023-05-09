@@ -17,3 +17,5 @@
  [Terraform](Terraform)
 
  [CD/CD](CICD)
+
+ [Automated Testing](AutomatedTesting)
