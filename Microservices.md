@@ -1,8 +1,8 @@
 # A Microservice
 Definition: _A microservice is a tiny and independent software process that runs on its own deployment schedule and can be updated independently._
 * small
-* indepedent
-* seperate deployment frequency
+* independent
+* separate deployment frequency
 
 Essentially, it **must be possible to update each microservice independently from other microservices**.
 
@@ -13,11 +13,11 @@ Microservices can be exposed to the outside world or only internally available.
 Typically, microservices have access to:
 * a database
 * file storage
-* a method of state perstistence
+* a method of state persistence
 
 ![a microservice](https://user-images.githubusercontent.com/83029234/232522673-5a73de6a-7a78-4bff-a68f-219fad722bff.png)
 
-Microservices are limited by themselves, however, a well-designed system can have several indepedent collaborating microservices providing great features and functioanlities; thus a **microservices application**.
+Microservices are limited by themselves, however, a well-designed system can have several independent collaborating microservices providing great features and functionalities; thus a **microservices application**.
 
 # A Microservices Application
 Definition: *A microservices application is a distributed program composed of many tiny services that collaborate to achieve the features and functionality of the overall project.*
@@ -42,7 +42,7 @@ The **cluster** can be orchestrated by a tool such as Kubernetes, while the enti
 - more difficult (steep learning curve)
 - core complexity
 
-# Modern Tooling for Microserices
+# Modern Tooling for Microservices
 * **Docker** - To package and deploy our services
 * **Docker Compose** - To test our microservices application on our development workstation
 * **Kubernetes** - To host our application in the cloud
@@ -62,7 +62,7 @@ Each microservice should be as small and simple as possible, thus each microserv
 Connections between microservices should be minimal, not sharing information unless required.
 
 ### High Cohesion
-All `src` code within a single microservice should belong together, contributing to the problem in that service's area of responsbility.
+All `src` code within a single microservice should belong together, contributing to the problem in that service's area of responsibility.
 
 ## Domain Driven Design (DDD)
 > a collection of principles and patterns that help developers craft elegant object systems
