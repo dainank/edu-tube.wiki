@@ -9,7 +9,7 @@
     - command
 - **Indirect** Messaging: An intermediary between the endpoints in the communication process (two parties do not need to know each other).
 
-Usualy indirect messages are sent through a 'message queue'. The main advantages of indirect messaging include:
+Usually indirect messages are sent through a 'message queue'. The main advantages of indirect messaging include:
 - security
 - scalability
 - extensibility
