@@ -1,10 +1,10 @@
 # A Microservice
 Definition: _A microservice is a tiny and independent software process that runs on its own deployment schedule and can be updated independently._
 * small
-* indepdent
+* indepedent
 * seperate deployment frequency
 
-Essentially, it **must be possible to update each microservice indepedently from other microservices**.
+Essentially, it **must be possible to update each microservice independently from other microservices**.
 
 Usually, a microservice, or several microservices are operated by a development team, with all the responsibility of said microservice(s) being covered by that team (development, testing, deployment and operations).
 
