@@ -27,9 +27,9 @@ thus automating this, reduces time and risks.
 
 3. Important work can be focused on when deployment is managed automatically.
 
-4. An audit trail is left behind when automated deploymentss take place.
+4. An audit trail is left behind when automated deployments take place.
 
-One key thing to note is that due to microservices being so complex and scalable, it is almost a neccesity to then automate the deployments.
+One key thing to note is that due to microservices being so complex and scalable, it is almost a necessity to then automate the deployments.
 
 # Services
 - GitHub Actions
